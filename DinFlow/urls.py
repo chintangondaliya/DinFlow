@@ -23,7 +23,8 @@ import apps.dashboard.apps
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('',include('apps.accounts.urls')),
+    path('login/',include('apps.accounts.urls')),
+    path('home/',include('apps.dashboard.urls'))
 
 
 ]
