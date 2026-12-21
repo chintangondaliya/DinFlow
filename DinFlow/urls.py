@@ -24,7 +24,9 @@ import apps.dashboard.apps
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('login/',include('apps.accounts.urls')),
-    path('home/',include('apps.dashboard.urls'))
+    path('register/',include('apps.accounts.urls')),
+    path('home/',include('apps.dashboard.urls')),
+    path('menu/',include('apps.menu.urls'))
 
 
 ]

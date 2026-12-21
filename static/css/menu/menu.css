@@ -1,0 +1,151 @@
+        .main_body {
+            background-image: url("/static/image/bg_Webcontent.png");
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+        
+        .left-panel {
+            width: 350px;
+            height: 100%;
+            background-color: #07543F;
+        }
+        
+        .left-btn {
+            width: 200;
+            margin-top: 15px;
+            height: 45px;
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+            justify-content: start;
+            background: white;
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            font-size: 25px;
+            cursor: pointer;
+            letter-spacing: 0.3px;
+            transition: all 0.3s ease;
+        }
+        
+        .left-btn :hover {
+            background: #087653;
+            color: white !important;
+            transform: scale(1.05);
+        }
+        
+        .left-btn :focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(8, 118, 83, 0.3);
+        }
+        
+        .right-panel {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .card {
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+        }
+        
+        .table-image {
+            height: 270px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .table-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        
+        .title_card {
+            position: absolute;
+            top: 16px;
+            left: 15px;
+            background: #171b14;
+            color: #d9bd76;
+            border: 1px solid #b59a55;
+            border-radius: 20px;
+            padding: 5px 13px;
+            font-size: 11px;
+            font-weight: 600;
+        }
+        
+        .rating {
+            position: absolute;
+            top: 16px;
+            right: 15px;
+            background: white;
+            border-radius: 20px;
+            padding: 5px 12px;
+            font-size: 13px;
+            font-weight: 600;
+        }
+        
+        .price {
+            position: absolute;
+            bottom: 15px;
+            left: 15px;
+            background: #09633d;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 25px;
+            font-weight: 600;
+        }
+        
+        .dish-category {
+            color: #a48743;
+            font-size: 13px;
+            font-weight: 600;
+            letter-spacing: 0.5px;
+        }
+        
+        .dish_time {
+            font-size: 13px;
+            color: #666;
+        }
+        
+        .food-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            font-weight: 700;
+            color: #201d19;
+            margin: 10px 0;
+        }
+        
+        .food-discrydescription {
+            color: #777;
+            font-size: 14px;
+            line-height: 1.7;
+            overflow: hidden;
+            min-height: 48px;
+        }
+        
+        .add-btn {
+            background: #075b39;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            margin-bottom: 10px;
+            padding: 10px 25px;
+            font-weight: 600;
+            box-shadow: 0 5px 15px rgba(0, 80, 45, 0.15);
+        }
+        
+        .card-footer {
+            border-top: 1px solid #eeeae2;
+            margin-top: 18px;
+            padding-top: 25px;
+        }
+        
+        .add-btn:hover {
+            background: #03452b;
+            color: white;
+        }

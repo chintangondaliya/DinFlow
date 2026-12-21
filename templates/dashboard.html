@@ -10,7 +10,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <title>Dashboard</title>
 </head>
-<body>
+<body class="main_card">
     <nav class="navbar navbar-expand-lg navbar-main sticky">
         <div class="container-fluid text-white ">
             
@@ -73,13 +73,13 @@
 
     </nav>
 
-    <div class="offcanvas offcanvas-start" id="exoffcanvas">
+    <div class="offcanvas offcanvas-start bg_offcanvas" id="exoffcanvas" >
         <div class="offcanvas-header dineflow-header">
             <img src="{% static 'image/brand-logo.png'%}" alt="" class="bg-transparent justify-content-start mt-auto me-auto " width="120" height="55">
             <button type="button" class="btn-close bg-transparent justify-content-end mb-auto" data-bs-dismiss="offcanvas"></button>
             
         </div>
-        <div class="offcanvas-body">
+        <div class="offcanvas-body ">
             <ul class="list-unstyled p-3 ">
                     <li>
                         <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-house pe-3"></i>DashBoard</a>
@@ -116,9 +116,217 @@
                         <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-question-circle pe-3"></i>Help & Support</a>
                     </li>
         </ul>
-
         </div>
     </div>
-    
+
+<div class="container-fluid   ">
+    <div class="row g-4 p-4">
+                <!--Table- 1 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card mt-0">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #01</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Small</b></small>
+                            <small>Capacity : <b>2 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                </div>
+                    <!--Table- 2 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card mt-0">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #02</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Small</b></small>
+                            <small>Capacity : <b>2 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <!--Table- 3 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card mt-0">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #03</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Small</b></small>
+                            <small>Capacity : <b>2 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    <!--Table- 4 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #04</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Medium</b></small>
+                            <small>Capacity : <b>4 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    <!--Table- 5 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #05</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Medium</b></small>
+                            <small>Capacity : <b>4 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <!--Table- 6 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #06</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Medium</b></small>
+                            <small>Capacity : <b>4 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <!--Table- 7 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #07</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Large</b></small>
+                            <small>Capacity : <b>6 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <!--Table- 8 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #08</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Large</b></small>
+                            <small>Capacity : <b>6 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                    <!--Table- 9 -->
+                    <div class="col-12 col-sm-6 col-md-4">
+                    <div class="table-card">
+                        <div class="d-flex justify-content-between">
+                            <h5>Table #09</h5>
+                            <button class="status">Available →</button> 
+
+                        </div>
+
+                        <div class="table-image">
+                            <img src="{% static 'image/table_image.png' %}"" alt="">
+                        </div>
+
+                        <hr class="mt-1 mb-1 fw-bold">
+
+                        <div class="d-flex justify-content-center">
+                            <small class="me-3 pe-4 border-2 border-end border-black">Size :<b> Large</b></small>
+                            <small>Capacity : <b>6 Person</b></i></small>
+                        
+                        </div>
+                    </div>
+                    </div>
+                    
+                
+    </div>
+    </div>
 </body>
 </html>
