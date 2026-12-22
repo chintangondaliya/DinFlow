@@ -1,5 +1,7 @@
 .body-main {
-    background-color: #061E18;
+    background-image: url("/static/image/bg-signup.png");
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 .container-main {

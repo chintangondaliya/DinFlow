@@ -1,0 +1,123 @@
+{%load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link  rel="stylesheet" href="{% static 'css/dashboard/navbar.css' %}">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <title>Dashboard</title>
+</head>
+<body class="main_card">
+    <nav class="navbar navbar-expand-lg navbar-main sticky">
+        <div class="container-fluid text-white ">
+            
+            <a class="ms-2" data-bs-toggle="offcanvas" href="#exoffcanvas">    
+                <span class="text-white fs-1" >
+                    <i class="bi bi-list"></i>
+                </span>
+            </a>
+            
+            <a href="#" class="navbar-brand ms-5">
+                <img src="{% static 'image/brand-logo.png'%}" alt="brand-logo" width="100%" height="60" class="d-inline-block rounded">
+            </a>
+            
+
+        <ul class="navbar-nav ms-auto mb-2"> 
+            <li class="nav-item">
+               <div class="search-box text-white fs-5">
+                    <i class="bi bi-search"></i>
+                    <input type="text" placeholder="Search orders, tables, menu, staff..." class="text-center">
+                
+                </div>
+            </li> 
+            <li class="nav-item"> 
+                <a class="nav-link" href="#">
+                    <span class="bell-icon ms-4 text-white fs-1">
+                        <i class="bi bi-bell"></i>
+                    </span>
+                </a> 
+            </li>
+
+        <li class="nav-item dropdown ms-4 mt-2 text-white border-3 border-start border-white">
+            
+                <a class="nav-link  dropdown-toggle" href="#" data-bs-toggle="dropdown">
+                    <span class="text-white fs-3 p-1">
+                        <i class="bi bi-person pe-2"></i>Admin
+                    </span>
+                </a>
+            <ul class="dropdown-menu"> 
+                <li>
+                    <a class="dropdown-item fs-4" href="#">
+                        <i class="bi bi-person pe-2"></i>Admin
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item fs-4" href="#">
+                        <i class="bi bi-person pe-2"></i>manager
+                    </a>
+                </li>
+                <li>
+                    <a class="dropdown-item fs-4" href="#">
+                        <i class="bi bi-person pe-2"></i>Admin
+                    </a>
+                </li>
+            </ul>
+        
+            </li>
+        </ul>
+
+        </div>
+
+    </nav>
+
+    <div class="offcanvas offcanvas-start bg_offcanvas" id="exoffcanvas" >
+        <div class="offcanvas-header dineflow-header">
+            <img src="{% static 'image/offcanvas-logo.png'%}" width="90%">
+            <button type="button" class="btn-close bg-transparent justify-content-end mb-auto" data-bs-dismiss="offcanvas"></button>
+            
+        </div>
+
+        <div class="offcanvas-body ">
+            <ul class="list-unstyled p-3 ">
+                    <li>
+                        <a href="{% url 'dashboard:dashboard'%}" class="p-3 text-black offcanvas-btn"><i class="bi bi-house pe-3"></i>DashBoard</a>
+                    </li>
+
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-cart pe-3"></i>POS / Orders</a>
+                    </li>
+
+                    <li>
+                        <a href="{% url 'menu:menu'%}" class="p-3 text-black offcanvas-btn"><i class="bi bi-menu-button-wide pe-3"></i>Manu Management </a>
+                    </li>
+      
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-table pe-3"></i>Table Managerment</a>
+                    </li>
+         
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-display pe-3"></i>Kitchen Display</a>
+                    </li>
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn nav-menu-btn"><i class="bi bi-pip-fill pe-3"></i>Staff Managements</a>
+                    </li>
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn "><i class="bi bi-box-seam pe-3"></i>Inventory  </a>
+                    </li>
+                    <br>
+                    <hr>
+                    <br>
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-gear-fill pe-3"></i>Setting </a>
+                    </li>
+                    <li>
+                        <a href="" class="p-3 text-black offcanvas-btn"><i class="bi bi-question-circle pe-3"></i>Help & Support</a>
+                    </li>
+        </ul>
+        </div>
+    </div>
+</body>
+</html>
