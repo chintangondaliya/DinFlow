@@ -34,158 +34,46 @@
             <div class="container-fluid">
             <div class="row g-4 p-4">
                 <!--Table- 1 -->
+                {% for item_data in item_data %}
+
                 <div class="col-12 col-sm-6 col-md-4">
                     <div class="card  rounded-5 mt-0 overflow-hidden">
                         
                         <div class="table-image">
-                            <img src="{% static 'image/offcanvas-image.png' %}" alt="">
+                            <img src="{{ item_data.img.url }}" alt="">
                             <div class="veg-logo">
                                 <img src="{% static 'image/veg-logo.png' %}" alt="">
                                 <span class="title_card">FEATURED</span>
                             </div>  
-                                <span class="rating">⭐ 4.8</span>
-                                <span class="price">$ 620</span>
+                                <span class="rating">⭐ {{item_data.rating}}</span>
+                                <span class="price">₨. {{item_data.price}}</span>
                         </div>
                         <div class="card-body">
                             <div class="d-flex justify-content-between">
-                                <span class="dish-category">MAIN COURSE</span> 
-                                <span class="dish_time">14 min</span> 
+                                <span class="dish-category">{{item_data.dish_category}}</span>
+                                <span class="dish_time">{{item_data.dish_time}}</span>
                             </div>
 
                             <div>
-                                <h4 class="food-name">Classic Margherita Pizza</h4>
-                                <p class="food-discrydescription">48-hour fermented Neapolitan dough
-                            blistered in a stone oven with San
-                            Marzano tomatoes and fresh basil.</p>
+                                <h4 class="food-name">{{item_data.dish_name}}</h4>
+                                <p class="food-discrydescription">{{item_data.detail}}</p>
                             </div>
                         
 
                         </div>
                         <div class="card-footer d-flex justify-content-between">
-                            <span class="mt-2">29 revew</span>
+                            <span class="mt-2">{{item_data.view}} revew</span>
                             <button class="add-btn">
                                 Add +
                             </button>
                         </div>
                     </div>
                 </div>
-                    <!--Table- 2 -->
-                    <!--Table- 1 -->
-                <div class="col-12 col-sm-6 col-md-4">
-                    <div class="card  rounded-5 mt-0 overflow-hidden">
-                        
-                        <div class="table-image">
-                            <img src="{% static 'image/offcanvas-image.png' %}"" alt="">
-                    <div class="veg-logo">
-                                <img src="{% static 'image/veg-logo.png' %}" alt="">
-                                <span class="title_card">FEATURED</span>
-                            </div>  
-
-                                <span class="rating">⭐ 4.8</span>
-                                <span class="price">$ 620</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between">
-                                <span class="dish-category">MAIN COURSE</span> 
-                                <span class="dish_time">14 min</span> 
-                            </div>
-
-                            <div>
-                                <h4 class="food-name">Classic Margherita Pizza</h4>
-                                <p class="food-discrydescription">48-hour fermented Neapolitan dough
-                            blistered in a stone oven with San
-                            Marzano tomatoes and fresh basil.</p>
-                            </div>
-                        
-
-                        </div>
-                        <div class="card-footer d-flex justify-content-between">
-                            <span class="mt-2">29 revew</span>
-                            <button class="add-btn">
-                                Add +
-                            </button>
-                        </div>
-                    </div>
                 </div>
-                <!--Table- 1 -->
-                <div class="col-12 col-sm-6 col-md-4">
-                    <div class="card  rounded-5 mt-0 overflow-hidden">
-                        
-                        <div class="table-image">
-                            <img src="{% static 'image/offcanvas-image.png' %}"" alt="">
-                    
-                                <div class="veg-logo">
-                                <img src="{% static 'image/veg-logo.png' %}" alt="">
-                                <span class="title_card">FEATURED</span>
-                            </div>  
-
-                                <span class="rating">⭐ 4.8</span>
-                                <span class="price">$ 620</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between">
-                                <span class="dish-category">MAIN COURSE</span> 
-                                <span class="dish_time">14 min</span> 
-                            </div>
-
-                            <div>
-                                <h4 class="food-name">Classic Margherita Pizza</h4>
-                                <p class="food-discrydescription">48-hour fermented Neapolitan dough
-                            blistered in a stone oven with San
-                            Marzano tomatoes and fresh basil.</p>
-                            </div>
-                        
-
-                        </div>
-                        <div class="card-footer d-flex justify-content-between">
-                            <span class="mt-2">29 revew</span>
-                            <button class="add-btn">
-                                Add +
-                            </button>
-                        </div>
-                    </div>
-                </div>
-                <!--Table- 1 -->
-                <div class="col-12 col-sm-6 col-md-4">
-                    <div class="card  rounded-5 mt-0 overflow-hidden">
-                        
-                        <div class="table-image">
-                            <img src="{% static 'image/offcanvas-image.png' %}"" alt="">
-                    
-                                <span class="title_card">FEATURED</span>
-
-                                <span class="rating">⭐ 4.8</span>
-                                <span class="price">$ 620</span>
-                        </div>
-                        <div class="card-body">
-                            <div class="d-flex justify-content-between">
-                                <span class="dish-category">MAIN COURSE</span> 
-                                <span class="dish_time">14 min</span> 
-                            </div>
-
-                            <div>
-                                <h4 class="food-name">Classic Margherita Pizza</h4>
-                                <p class="food-discrydescription">48-hour fermented Neapolitan dough
-                            blistered in a stone oven with San
-                            Marzano tomatoes and fresh basil.</p>
-                            </div>
-                        
-
-                        </div>
-                        <div class="card-footer d-flex justify-content-between">
-                            <span class="mt-2">29 revew</span>
-                            <button class="add-btn">
-                                Add +
-                            </button>
-                        </div>
-                    </div>
-                </div>
+                {% endfor %}
             
-
+            </div>
         </div>
 
-</div>
-</div>
-</div>
 </body>
 </html>

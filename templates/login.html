@@ -36,7 +36,8 @@
 
        <div class="right-panel login-panel">
             <h2 class="text-center">Login account</h2>
-            <form>
+            <form method="post">
+                {% csrf_token %}
                 <div class="right-main ">
                     <div class="form-floating ">
                         <input type="email" name="email" placeholder="Email Address" class="form-control mt-4"  >
