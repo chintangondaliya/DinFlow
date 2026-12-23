@@ -1,0 +1,69 @@
+{% load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <title>DineFlow Authentication</title>
+        <link  rel="stylesheet" href="{% static 'css/accounts/login.css' %}">
+         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body class="body-main">
+
+    <h1 class="text-center text-white mt-5 fw-bold fs-0 ">
+        Sign-Up & Sign-In
+    </h1>
+
+    <div class="container-main mt-4 " id="authCard" >
+        <div class="left-panel justify-content-start" >
+            <div class="brand-content">
+                    <h5>DINEFLOW</h5>
+
+                    <h2>𝑀𝒶𝓃𝒶𝑔𝑒 𝓎𝑜𝓊𝓇<br>
+                        <i>restaurant smarter.</i>
+                    </h2>
+
+                    <p>
+                        One platform for every order,
+                        every table and every kitchen.
+                    </p>
+                </div>
+
+        </div>
+ <!-- Sign-up -->
+        <div class="right-panel">
+            <h2 class="text-center mt-4">Create account</h2>
+            <form method="post">
+                {% csrf_token %}
+                <div class="right-main ">
+                    <div class="form-floating ">
+                        <input type="text" name="name" placeholder="Full Name" class="form-control mt-4" active >
+                        <label class="form-label fw-bold">Full Name</label>
+
+                    </div>
+                    <div class="form-floating ">
+                        <input type="email" name="email" placeholder="Email Address" class="form-control mt-4"  >
+                        <label class="form-label fw-bold">Email address</label>
+                    </div>
+                    <div class="form-floating ">
+                        <input type="password" name="password" placeholder="Password" class="form-control mt-4"  >
+                        <label class="form-label fw-bold">Password</label>
+                    </div>
+                    <button class="create-btn" type="submit" name="submit">Create Account</button>
+                    <div class="mt-2 ms-4">
+                        <span>Already have an account ?</span>
+                        <a type="button" class="a" href="{% url 'login' %}" id="showLogin">Sign in</a>
+                    </div>
+
+                </div>
+
+
+            </form>
+
+        </div>
+
+    </div>
+</body>
+</html>

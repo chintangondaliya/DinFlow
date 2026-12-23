@@ -32,17 +32,13 @@
                 </div>
 
         </div>
+        <!-- Sign-in -->
 
-        <!-- Sign-up -->
-        <div class="right-panel signup-panel">
-            <h2 class="text-center mt-4">Create account</h2>
-            <form>
+       <div class="right-panel login-panel">
+            <h2 class="text-center">Login account</h2>
+            <form method="post">
+                {% csrf_token %}
                 <div class="right-main ">
-                    <div class="form-floating ">
-                        <input type="text" name="name" placeholder="Full Name" class="form-control mt-4" active >
-                        <label class="form-label fw-bold">Full Name</label>
-                        
-                    </div>
                     <div class="form-floating ">
                         <input type="email" name="email" placeholder="Email Address" class="form-control mt-4"  >
                         <label class="form-label fw-bold">Email address</label>
@@ -53,8 +49,8 @@
                     </div>
                     <button class="create-btn" type="submit" name="submit">Create Account</button>
                     <div class="mt-2 ms-4">
-                        <span>Already have an account ?</span>
-                        <a type="button" class="a" href="#" id="showLogin">Sign in</a>
+                        <span>Don't have an account?</span>
+                        <a type="button" class="a" href="{% url 'register' %}">Sign in</a>
                     </div>
 
                 </div>
@@ -64,54 +60,7 @@
 
         </div>
 
-        <!-- Sign-in -->
-
-       <!-- <div class="right-panel login-panel">
-            <h2 class="text-center">Login account</h2>
-            <form>
-                <div class="right-main ">
-                    <div class="form-floating ">
-                        <input type="email" name="email" placeholder="Email Address" class="form-control mt-4"  >
-                        <label class="form-label fw-bold">Email address</label>
-                    </div>
-                    <div class="form-floating ">
-                        <input type="password" name="password" placeholder="Password" class="form-control mt-4"  >
-                        <label class="form-label fw-bold">Password</label>
-                    </div>
-                    <button class="create-btn" type="submit" name="submit">Create Account</button>
-                    <div class="mt-2 ms-4">
-                        <span>Already have an account ?</span>
-                        <a type="button" class="a" href="#" id="showSignup">Sign in</a>
-                    </div>
-
-                </div>
-
-
-            </form>
-
-        </div>-->
-
 
     </div>
-
-
-<script>
-    const authCard = document.getElementById("authCard");
-
-    const showSignup = document.getElementById("showSignup");
-    const showLogin = document.getElementById("showLogin");
-
-    showSignup.addEventListener("click", function(e) {
-        e.preventDefault();
-        authCard.classList.add("active");
-    });
-
-    showLogin.addEventListener("click", function(e) {
-        e.preventDefault();
-        authCard.classList.remove("active");
-    });
-</script>
-
-
 </body>
 </html>
