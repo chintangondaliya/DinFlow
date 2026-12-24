@@ -25,12 +25,9 @@ import apps.dashboard.apps
 urlpatterns = [
     path('admin/', admin.site.urls),
     path('',include('apps.accounts.urls'),name='root_home'),
-    path('login/',include('apps.accounts.urls')),
-    path('register/',include('apps.accounts.urls')),
+    path('accounts/',include('apps.accounts.urls')),
     path('dashboard/',include('apps.dashboard.urls')),
-    path('navbar/',include('apps.dashboard.urls')),
-    path('menu/',include('apps.menu.urls'))
-
+    path('menu/',include('apps.menu.urls')),
 
 ]
 urlpatterns += static(settings.MEDIA_URL, document_root=settings.MEDIA_ROOT)

@@ -24,10 +24,6 @@ SECRET_KEY = 'django-insecure-di0_s=+#vxu$^6dd(01*30^9=@5=ymhh!+dqa_apdy!*3kaxcz
 
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
-
-ALLOWED_HOSTS = []
-
-
 # Application definition
 
 INSTALLED_APPS = [
@@ -132,3 +128,4 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+LOGIN_URL = '/login/'
